@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rouge Valley Church | Home</title>
+  <meta name="description" content="Welcome to Rouge Valley Church in Scarborough. Join us this Sunday at 2:00 PM as we pursue God together.">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="components.js" defer></script>
+</head>
+<body>
+  <rv-navbar></rv-navbar>
+
+  <header class="hero" style="background-image: url('assets/hero.png');">
+    <div class="hero-content">
+      <h1>Welcome to Rouge Valley</h1>
+      <p>A community of faith, hope, and love in Scarborough.</p>
+      <a href="about.html" class="btn btn-primary" style="margin-right: 15px;">Our Story</a>
+      <a href="contact.html" class="btn btn-accent">Plan a Visit</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="py-5">
+      <div class="container text-center animate-up">
+        <h2>Join Us This Sunday</h2>
+        <p style="max-width: 600px; margin: 0 auto 2rem;">
+          Whether you're new to the area, exploring faith for the first time, or looking for a church family, you are welcome here. We'd love to meet you!
+        </p>
+        <div class="grid-2 mt-4">
+          <div class="glass-card">
+            <h3 style="color: var(--text-dark);">Sunday Service</h3>
+            <p style="font-size: 2rem; font-weight: 700; color: var(--primary-color);">2:00 PM</p>
+            <p>Join us in-person or via live stream.</p>
+          </div>
+          <div class="glass-card">
+            <h3 style="color: var(--text-dark);">Location</h3>
+            <p style="font-weight: 500; font-size: 1.25rem;">70 Old Kingston Road</p>
+            <p>Scarborough, ON M1E 3J5</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5" style="background-color: var(--bg-white);">
+      <div class="container">
+        <div class="grid-2 align-items-center" style="align-items: center;">
+          <div class="animate-up">
+            <h2>Our Purpose</h2>
+            <p>At Rouge Valley Church, our mission is to know Jesus Christ and to make Him known. We are affiliated with The Christian and Missionary Alliance in Canada and are passionate about serving our community.</p>
+            <a href="about.html" class="btn btn-primary mt-2">Learn More About Us</a>
+          </div>
+          <div class="glass-card text-center animate-up" style="background: var(--primary-light); color: white;">
+            <h3 style="color: white; margin-bottom: 2rem;">Mid-Week Connection</h3>
+            <p style="color: #e5e7eb;">Stay connected throughout the week with our online prayer gatherings.</p>
+            <p style="font-size: 1.5rem; font-weight: 600; margin: 1.5rem 0;">Wednesdays at 7:30 PM (Zoom)</p>
+            <a href="contact.html" class="btn btn-accent mt-2">Request Link</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <rv-footer></rv-footer>
+</body>
+</html>

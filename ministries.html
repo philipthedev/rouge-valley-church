@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ministries | Rouge Valley Church</title>
+  <meta name="description" content="Discover the ministries at Rouge Valley Church including Sunday Services and Mid-Week prayer meetings.">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="components.js" defer></script>
+  <style>
+    .page-header {
+      background: var(--primary-color);
+      color: white;
+      padding: 150px 0 80px;
+      text-align: center;
+    }
+    .ministry-card {
+      background: white;
+      border-radius: var(--border-radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      transition: all 0.3s ease;
+      height: 100%;
+    }
+    .ministry-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-lg);
+    }
+    .ministry-card-content {
+      padding: 2rem;
+    }
+    .ministry-icon {
+      width: 60px;
+      height: 60px;
+      background: var(--primary-light);
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+  </style>
+</head>
+<body>
+  <rv-navbar></rv-navbar>
+
+  <header class="page-header">
+    <div class="container animate-up">
+      <h1 style="color: white; font-size: 3rem;">Our Ministries</h1>
+      <p style="color: #e5e7eb; font-size: 1.25rem;">Connecting, growing, and serving together.</p>
+    </div>
+  </header>
+
+  <main class="py-5 bg-light">
+    <div class="container animate-up">
+      <div class="grid-3">
+        <div class="ministry-card">
+          <div class="ministry-card-content">
+            <div class="ministry-icon">✞</div>
+            <h3>Sunday Worship Gathering</h3>
+            <p>Our main worship service happens every Sunday at <strong>2:00 PM</strong>. We gather for contemporary worship, solid biblical teaching, and fellowship.</p>
+            <p>Whether you've been a Christian for years or are exploring faith for the first time, our Sunday service is an engaging environment where you can connect with God and our community.</p>
+          </div>
+        </div>
+
+        <div class="ministry-card">
+          <div class="ministry-card-content">
+            <div class="ministry-icon">🙏</div>
+            <h3>Wednesday Prayer Meetings</h3>
+            <p>Prayer is the heart of our church. Join us online every Wednesday night for an uplifting time of corporate prayer via Zoom.</p>
+            <p>We share updates, bear each other's burdens, and seek God's presence together. Please contact us for the secure Zoom link to join this mid-week spiritual refreshment.</p>
+            <a href="contact.html" class="btn btn-primary mt-2">Request Zoom Link</a>
+          </div>
+        </div>
+
+        <div class="ministry-card">
+          <div class="ministry-card-content">
+            <div class="ministry-icon">📚</div>
+            <h3>Sunday School Service</h3>
+            <p>Our Sunday School program runs alongside our main worship gathering.</p>
+            <p>We provide a safe, fun, and educational environment for children of all ages to learn about God's love through engaging stories, crafts, and activities.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <rv-footer></rv-footer>
+</body>
+</html>
